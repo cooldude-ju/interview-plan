@@ -1,0 +1,63 @@
+:root{--bg:#0f1724;--card:#0b1220;--accent:#7c3aed;--muted:#9aa4b2;--glass:rgba(255,255,255,0.03)}body{font-family:Inter,system-ui,Segoe UI,Helvetica,Arial;color:#e6eef8;background:linear-gradient(180deg,#071020 0%, #07112a 100%);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px} .app{width:920px;max-width:95%}header h1{margin:0;font-weight:700;font-size:1.6rem;color:white}header .subtitle{color:var(--muted);margin:6px 0 20px} .card{background:var(--card);padding:22px;border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,0.6);margin-bottom:18px} .question{font-size:1.1rem;color:#dceeff;min-height:64px} .controls{margin-top:12px;display:flex;gap:8px} button{background:linear-gradient(180deg,var(--accent),#5b21b6);border:none;color:white;padding:8px 12px;border-radius:8px;cursor:pointer;font-weight:600} button[disabled]{opacity:0.5;cursor:not-allowed} .listening{color:#58d68d;font-weight:700;margin-top:10px} .hidden{display:none} textarea{width:100%;margin-top:12px;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:var(--glass);color:white} .transcript{margin-top:12px;color:var(--muted);white-space:pre-wrap} #feedback pre{white-space:pre-wrap;color:#e6eef8} footer{color:var(--muted);margin-top:8px}
+
+/* Role Selection Styles */
+.role-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.role-btn {
+  background: var(--card);
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  color: #e6eef8;
+}
+
+.role-btn:hover {
+  background: var(--accent);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.role-btn h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.role-btn p {
+  margin: 0;
+  opacity: 0.8;
+  font-size: 0.9rem;
+}
+
+/* Voice Settings Button */
+#voiceSettingsBtn {
+  background: linear-gradient(180deg, #6366f1, #4f46e5);
+  font-size: 0.9rem;
+}
+
+#voiceSettingsBtn:hover {
+  background: linear-gradient(180deg, #4f46e5, #4338ca);
+}
+
+/* Enhanced listening indicator */
+.listening {
+  animation: pulse 1.5s infinite;
+  background: rgba(88, 214, 141, 0.1);
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #58d68d;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.6; }
+  100% { opacity: 1; }
+}

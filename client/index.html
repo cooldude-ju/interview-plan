@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Interview Practice Partner — Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Interview Practice Partner</h1>
+      <p class="subtitle">Voice-first mock interviews — adaptive follow-ups and feedback</p>
+    </header>
+
+    <main>
+      <section id="roleSelection" class="card">
+        <h2>Choose Your Interview Role</h2>
+        <div class="role-buttons">
+          <button class="role-btn" data-role="software-engineer">
+            <h3>Software Engineer</h3>
+            <p>Technical interviews covering algorithms, system design, and coding</p>
+          </button>
+          <button class="role-btn" data-role="sales">
+            <h3>Sales Representative</h3>
+            <p>Sales scenarios, client management, and negotiation skills</p>
+          </button>
+          <button class="role-btn" data-role="retail">
+            <h3>Retail Associate</h3>
+            <p>Customer service, problem-solving, and retail operations</p>
+          </button>
+        </div>
+      </section>
+
+      <section id="card" class="card hidden">
+        <div id="question" class="question">Select a role above to begin your interview.</div>
+
+        <div id="listening" class="listening hidden">● Listening...</div>
+
+        <div class="controls">
+          <button id="startBtn" class="hidden">Start Interview</button>
+          <button id="backBtn">← Back to Role Selection</button>
+          <button id="toggleSpeechBtn">🔊 Speech: ON</button>
+          <button id="micBtn">🎤 Start Voice</button>
+          <button id="voiceSettingsBtn">⚙️ Voice Settings</button>
+          <button id="sendBtn">Send Text</button>
+        </div>
+
+        <textarea id="userText" placeholder="Or type your answer here..." rows="4"></textarea>
+
+        <div id="transcript" class="transcript hidden"></div>
+
+      </section>
+
+      <section id="feedback" class="card hidden">
+        <h3>Feedback</h3>
+        <pre id="feedbackPre"></pre>
+      </section>
+    </main>
+
+    <footer>
+      <small>Demo — replace LLM keys and run the server. Uses browser SpeechRecognition when available.</small>
+    </footer>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
